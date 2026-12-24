@@ -1,0 +1,14 @@
+﻿
+  output_files\qick_varC.fit.rpt:3006:+-------------------------------------------------+
+  output_files\qick_varC.fit.rpt:3007:; Fitter DSP Block Usage Summary                  ;
+  output_files\qick_varC.fit.rpt:3008:+-----------------------------------+-------------+
+  output_files\qick_varC.fit.rpt:3009:; Statistic                         ; Number Used ;
+  output_files\qick_varC.fit.rpt:3010:+-----------------------------------+-------------+
+> output_files\qick_varC.fit.rpt:3011:; Tensor Fixed-Point                ; 16          ;
+  output_files\qick_varC.fit.rpt:3012:; Sum of Two 18x18                  ; 4           ;
+  output_files\qick_varC.fit.rpt:3013:; Total number of DSP blocks        ; 20          ;
+  output_files\qick_varC.fit.rpt:3014:; Fixed Point Signed Multiplier     ; 7           ;
+  output_files\qick_varC.fit.rpt:3015:; Fixed Point Mixed Sign Multiplier ; 1           ;
+  output_files\qick_varC.fit.rpt:3016:+-----------------------------------+-------------+
+
+

@@ -1,0 +1,84 @@
+﻿
+  output_files\qick_varB.fit.rpt:2941:; u_dut|g_bf[1].u_tw|add_2~DATAOUTA0                                        ; 
+Sum of two 18x18 ; partially registered ; 3.00          ; Vcc,NoRegisters                     ; registered  ; 
+u_dut|g_lane[5].u_fir_q|dout[0]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[1]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[2]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[3]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[4]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[5]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[6]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[7]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[8]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[9]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[10]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[11]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[12]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[13]~_Duplicate, 
+u_dut|g_lane[5].u_fir_q|dout[14]~_Duplicate, u_dut|g_lane[5].u_fir_q|dout[15]~_Duplicate ; -- ; registered  ; 
+u_dut|g_lane[5].u_fir_i|dout[0]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[1]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[2]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[3]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[4]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[5]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[6]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[7]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[8]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[9]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[10]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[11]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[12]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[13]~_Duplicate, 
+u_dut|g_lane[5].u_fir_i|dout[14]~_Duplicate, u_dut|g_lane[5].u_fir_i|dout[15]~_Duplicate ; -- ; --         ; --        
+ ; --         ; --         ; --         ; --         ; --         ; --         ; unregistered - input is constant ; 
+unregistered - input is constant ; unregistered - input is constant ; unregistered - input is constant ; unregistered 
+; u_dut|g_bf[1].u_tw|add_2~mac_pl[0][15..30] ; u_dut|g_bf[1].u_tw|yi[0..15] ; no           ; no             ; no       
+         ; no                      ; no                      ;
+  output_files\qick_varB.fit.rpt:2942:; u_dut|g_bf[3].u_tw|add_0~DATAOUTA0                                        ; 
+Sum of two 18x18 ; partially registered ; 3.00          ; Vcc,NoRegisters                     ; registered  ; 
+u_dut|g_lane[7].u_fir_q|dout[0..15]                                                                                    
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                  ; -- 
+; registered  ; u_dut|g_lane[7].u_fir_i|dout[0..15]                                                                    
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+           ; -- ; --         ; --         ; --         ; --         ; --         ; --         ; --         ; --        
+ ; unregistered - input is constant ; unregistered - input is constant ; unregistered - input is constant ; 
+unregistered - input is constant ; unregistered ; u_dut|g_bf[3].u_tw|add_0~mac_pl[0][15..30] ; 
+u_dut|g_bf[3].u_tw|yr[0..15] ; no           ; no             ; no                ; no                      ; no        
+              ;
+  output_files\qick_varB.fit.rpt:2943:; u_dut|g_bf[3].u_tw|add_2~DATAOUTA0                                        ; 
+Sum of two 18x18 ; partially registered ; 3.00          ; Vcc,NoRegisters                     ; registered  ; 
+u_dut|g_lane[7].u_fir_q|dout[0]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[1]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[2]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[3]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[4]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[5]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[6]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[7]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[8]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[9]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[10]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[11]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[12]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[13]~_Duplicate, 
+u_dut|g_lane[7].u_fir_q|dout[14]~_Duplicate, u_dut|g_lane[7].u_fir_q|dout[15]~_Duplicate ; -- ; registered  ; 
+u_dut|g_lane[7].u_fir_i|dout[0]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[1]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[2]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[3]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[4]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[5]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[6]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[7]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[8]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[9]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[10]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[11]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[12]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[13]~_Duplicate, 
+u_dut|g_lane[7].u_fir_i|dout[14]~_Duplicate, u_dut|g_lane[7].u_fir_i|dout[15]~_Duplicate ; -- ; --         ; --        
+ ; --         ; --         ; --         ; --         ; --         ; --         ; unregistered - input is constant ; 
+unregistered - input is constant ; unregistered - input is constant ; unregistered - input is constant ; unregistered 
+; u_dut|g_bf[3].u_tw|add_2~mac_pl[0][15..30] ; u_dut|g_bf[3].u_tw|yi[0..15] ; no           ; no             ; no       
+         ; no                      ; no                      ;
+> output_files\qick_varB.fit.rpt:2944:; u_dut|g_lane[0].u_fir_i|u_mac1|u_dsp|native_int9_sum6|tennm_mac_component ; 
+Sum of Six 9x9   ; fully registered     ; 4.00          ;                                     ; registered  ; 
+registered                                                                                                             
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                  ; -- 
+; registered  ; registered                                                                                             
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+                                                                                                                       
+           ; -- ; registered ; registered ; registered ; registered ; registered ; registered ; registered ; 
+registered ; --                               ; --                               ; --                               ; 
+--                               ; registered   ; registered                                 ; registered              
+     ; no           ; no             ; no                ; no                      ; no                      ;
+
+

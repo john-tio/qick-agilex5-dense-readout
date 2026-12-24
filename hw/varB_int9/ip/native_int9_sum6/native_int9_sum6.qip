@@ -1,0 +1,44 @@
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_TOOL_VERSION "26.3"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_TOOL_VENDOR_NAME "Altera Corporation"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_TOP_LEVEL_COMPONENT_NAME "agilex_native_fixed_point_dsp"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name OCS_IP_FILE [file join $::quartus(qip_path) "../native_int9_sum6.ip"]
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name OCS_IP_TYPE "agilex_native_fixed_point_dsp"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name OCS_IP_VERSION "3.0.0"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name OCS_IP_HASH "snl3u5i"
+set_global_assignment -library "native_int9_sum6" -name SOPCINFO_FILE [file join $::quartus(qip_path) "native_int9_sum6.sopcinfo"]
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name SLD_INFO "QSYS_NAME native_int9_sum6 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "native_int9_sum6" -name MISC_FILE [file join $::quartus(qip_path) "native_int9_sum6.cmp"]
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_TARGETED_DEVICE_FAMILY "Agilex 5"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 5}"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "native_int9_sum6" -name MISC_FILE [file join $::quartus(qip_path) "../native_int9_sum6.ip"]
+
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_NAME "bmF0aXZlX2ludDlfc3VtNl9hZ2lsZXhfbmF0aXZlX2ZpeGVkX3BvaW50X2RzcF8zMDBfc25sM3U1aQ=="
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_DISPLAY_NAME "TmF0aXZlIEZpeGVkIFBvaW50IERTUCBBZ2lsZXggRlBHQSBJUA=="
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_VERSION "My4wLjA="
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_DESCRIPTION "VGhlIEFnaWxleCBOYXRpdmUgRml4ZWQgUG9pbnQgRFNQIE1lZ2FmdW5jdGlvbiBhbGxvd3MgdXNlcnMgdG8gY29uZmlndXJlIGFsbCB0aGUgdmFyaWFibGUgcHJlY2lzaW9uIERTUCBibG9jayBvcGVyYXRpb25hbCBtb2RlcyBhbmQgZmVhdHVyZXM="
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_GROUP "RFNQL1ByaW1pdGl2ZSBEU1A="
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly9kb2NzLmFsdGVyYS5jb20vci9kb2NzLzgxMzk2OC9jdXJyZW50Lw=="
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_COMPONENT_NAME "bmF0aXZlX2ludDlfc3VtNg=="
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "native_int9_sum6" -library "native_int9_sum6" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "agilex_native_fixed_point_dsp_300" -name VERILOG_FILE [file join $::quartus(qip_path) "agilex_native_fixed_point_dsp_300/synth/native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i.v"]
+set_global_assignment -library "native_int9_sum6" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/native_int9_sum6.v"]
+
+
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_TOOL_NAME "agilex_native_fixed_point_dsp"
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_TOOL_VERSION "3.0.0"
+set_global_assignment -entity "native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i" -library "agilex_native_fixed_point_dsp_300" -name IP_TOOL_ENV "QsysPrimePro"
+

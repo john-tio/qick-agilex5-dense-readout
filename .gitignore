@@ -1,0 +1,16 @@
+qdb/
+dni/
+output_files/
+db/
+incremental_db/
+*.sof
+*.rbf
+*.jic
+*.log
+*.rpt
+*.qdb
+*.qws
+*.done
+*.sld
+__pycache__/
+.work/

@@ -1,0 +1,4 @@
+variant,dynamic_w,static_before_savings_w,static_savings_w,total_on_chip_w,confidence,notes
+varA_dsp,1.047,1.412,-0.664,1.795,Low,vectorless quartus_pow; board SOF @100 MHz fabric; insufficient toggle data
+varB_int9,1.164,1.407,-0.662,1.910,Low,vectorless quartus_pow; board SOF @200 MHz fabric; insufficient toggle data
+varC_tensor_native,1.118,1.406,-0.661,1.862,Low,vectorless quartus_pow; board SOF @200 MHz fabric; insufficient toggle data

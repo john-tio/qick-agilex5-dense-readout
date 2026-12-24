@@ -1,0 +1,22 @@
+	component native_int9_sum6 is
+		port (
+			ay      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- ay
+			by      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- by
+			ax      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- ax
+			bx      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- bx
+			cx      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- cx
+			dx      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- dx
+			cy      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- cy
+			dy      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- dy
+			ex      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- ex
+			ey      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- ey
+			fx      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- fx
+			fy      : in  std_logic_vector(8 downto 0)  := (others => 'X'); -- fy
+			clr0    : in  std_logic                     := 'X';             -- reset
+			clr1    : in  std_logic                     := 'X';             -- reset
+			clk     : in  std_logic                     := 'X';             -- clk
+			ena     : in  std_logic_vector(2 downto 0)  := (others => 'X'); -- ena
+			resulta : out std_logic_vector(63 downto 0)                     -- resulta
+		);
+	end component native_int9_sum6;
+

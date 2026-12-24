@@ -1,0 +1,10 @@
+# Golden SNR (INT16 varA reference)
+
+Golden: `results\snr_mf_A_p32.bin` · beats=40 · ch=0..3 IQ
+Metric: lag-align=yes, LS scale-norm=yes (maxlag=32)
+
+| DUT | nsamp | lag | |scale| | MSE | SNR (dB) | max |err| |
+|-----|------:|----:|--------:|----:|---------:|----------:|
+| `snr_mf_B_p32.bin` | 120 | -8 | 2.113 | 2.9397e+04 | -0.59 | 552.7 |
+
+Note: VarB/C FIR coeffs are full-scale matched quantizations of VarA with FIR-out ASR (B/C>>>5). MF: B matched INT16→INT9 (×255/1400); C matched INT16→INT8 (×127/1400), sat(ASR6), out>>>4. Scale-norm SNR isolates packing/sample-quant residual after gain match.

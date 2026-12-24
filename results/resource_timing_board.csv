@@ -1,0 +1,4 @@
+variant,alms,registers,dsp_total,ram_blocks,fmax_mhz_clk_fab,setup_slack_ns,timing_met,clock_mhz,notes
+varA_dsp,16906,15773,184,66,160.57,3.772,yes,100,post Fmax/MF pipe board re-fit 2026-12-24; Pass @100
+varB_int9,13647,13487,98,60,206.19,0.150,yes,200,post Fmax/MF pipe board re-fit 2026-12-24; Pass @200 (clears prior -0.09 episode)
+varC_tensor_native,13343,10526,29,60,213.63,0.319,yes,200,post Fmax/MF pipe board re-fit 2026-12-24; Pass @200

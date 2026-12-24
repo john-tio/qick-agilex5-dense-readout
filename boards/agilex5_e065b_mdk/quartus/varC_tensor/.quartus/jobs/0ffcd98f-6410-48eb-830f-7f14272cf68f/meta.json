@@ -1,0 +1,20 @@
+{
+  "jobId": "0ffcd98f-6410-48eb-830f-7f14272cf68f",
+  "pid": 32552,
+  "kind": "compile",
+  "mode": "detached-cli",
+  "flow": "compile",
+  "toolName": "quartus_sh",
+  "args": [
+    "--flow",
+    "compile",
+    "qick_varC"
+  ],
+  "projectDir": "C:\\work\\Quantum\\qick-agilex5\\boards\\agilex5_e065b_mdk\\quartus\\varC_tensor",
+  "projectName": "qick_varC",
+  "status": "completed",
+  "startedAt": "2026-12-22T12:45:58.956Z",
+  "idemKey": "compile:C:\\work\\Quantum\\qick-agilex5\\boards\\agilex5_e065b_mdk\\quartus\\varC_tensor/qick_varC",
+  "endedAt": "2026-12-22T13:05:29.146Z",
+  "exitCode": 0
+}

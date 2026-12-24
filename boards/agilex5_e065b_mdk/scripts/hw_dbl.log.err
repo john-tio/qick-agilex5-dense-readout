@@ -1,0 +1,5 @@
+java.lang.Exception: claim_service: Could not claim service at /devices/A5EC065AB32A(.|NL)|..@1#3-7.4-iface0#Agilex 5E065B MDK Carrier#127.0.0.1:1370/(link)/JTAG/(110:132 v1 #0)/phy_0/master: Channel is opened
+    while executing
+"claim_service master $m qick {{0 0x40000 READWRITE}}"
+    invoked from within
+"set c [claim_service master $m qick {{0 0x40000 READWRITE}}]"

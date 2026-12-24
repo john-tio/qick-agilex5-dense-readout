@@ -1,0 +1,12 @@
+Error when locking node: SERVER_ACTIVE
+	at com.altera.systemconsole.internal.plugin.jtag.aji.JtagException.create(JtagException.java:24)
+	at com.altera.systemconsole.internal.plugin.jtag.aji.AJIChannel.lock0(Native Method)
+	at com.altera.systemconsole.internal.plugin.jtag.aji.AJIChannel.lock(AJIChannel.java:302)
+	at com.altera.systemconsole.internal.plugin.jtag.phy.JtagPhyDrAccess.lockDrAccess(JtagPhyDrAccess.java:174)
+	at com.altera.systemconsole.internal.plugin.jtag.phy.JtagPhy2$PhyRunner.runInternal(JtagPhy2.java:674)
+	at com.altera.systemconsole.internal.plugin.jtag.phy.JtagPhy2$PhyRunner.run(JtagPhy2.java:644)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)

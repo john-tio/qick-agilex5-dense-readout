@@ -1,0 +1,20 @@
+{
+  "jobId": "a8fa219e-008e-4868-ae1e-844cb588a2f5",
+  "pid": 35064,
+  "kind": "compile",
+  "mode": "detached-cli",
+  "flow": "compile",
+  "toolName": "quartus_sh",
+  "args": [
+    "--flow",
+    "compile",
+    "qick_algoC"
+  ],
+  "projectDir": "c:\\work\\Quantum\\qick-agilex5\\boards\\agilex5_e065b_mdk\\quartus\\algo_varC",
+  "projectName": "qick_algoC",
+  "status": "completed",
+  "startedAt": "2026-12-22T04:37:20.242Z",
+  "idemKey": "compile:c:\\work\\Quantum\\qick-agilex5\\boards\\agilex5_e065b_mdk\\quartus\\algo_varC/qick_algoC",
+  "endedAt": "2026-12-22T05:01:43.490Z",
+  "exitCode": 0
+}

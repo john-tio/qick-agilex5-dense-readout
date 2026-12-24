@@ -1,0 +1,14 @@
+# MK-A5E065BB32AEA / DK-A5E065BB32AEA PRQ — board shell pins
+# Provenance: Altera board.qsf + system-platform-packs agilex5-e065b-mdk shell
+
+set_location_assignment PIN_BK31 -to clk_hvio_6a_100m
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to clk_hvio_6a_100m
+set_instance_assignment -name INPUT_TERMINATION OFF -to clk_hvio_6a_100m
+set_instance_assignment -name GLOBAL_SIGNAL ON -to clk_hvio_6a_100m
+
+set_location_assignment PIN_BU28 -to fpga_resetn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_resetn
+set_instance_assignment -name INPUT_TERMINATION OFF -to fpga_resetn
+
+set_location_assignment PIN_CF12 -to gpio_led
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to gpio_led

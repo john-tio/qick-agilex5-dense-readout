@@ -1,0 +1,23 @@
+	component native_tensor_fxp is
+		port (
+			clk          : in  std_logic                     := 'X';             -- clk
+			clr0         : in  std_logic                     := 'X';             -- clr
+			clr1         : in  std_logic                     := 'X';             -- clr
+			load_bb_one  : in  std_logic                     := 'X';             -- load_bb_one
+			load_bb_two  : in  std_logic                     := 'X';             -- load_bb_two
+			load_buf_sel : in  std_logic                     := 'X';             -- load_buf_sel
+			data_in_1    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_2    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_3    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_4    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_5    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_6    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_7    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_8    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_9    : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			data_in_10   : in  std_logic_vector(7 downto 0)  := (others => 'X'); -- data_in
+			fxp32_col_1  : out std_logic_vector(31 downto 0);                    -- result
+			fxp32_col_2  : out std_logic_vector(31 downto 0)                     -- result
+		);
+	end component native_tensor_fxp;
+

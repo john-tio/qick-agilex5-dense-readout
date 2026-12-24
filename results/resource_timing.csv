@@ -1,0 +1,5 @@
+variant,alms,registers,dsp_total,fmax_mhz,restricted_fmax_mhz,setup_slack_ns_at_300mhz,timing_met_300mhz,notes
+varA_dsp,15880,18057,185,305.53,305.53,0.060,yes,FIR pairwise+fold; FFT banked WRA/WRB; NCO idx pipe; Aggressive Performance; rst/soft_reset FP
+varB_int9,12527,13337,98,250.63,250.63,0.010,yes,MF scale 4-stage + FFT banked sample; MEETS 300 MHz (prior fit)
+varC_tensor_native,13089,10844,29,316.66,316.66,0.175,yes,FFT banked ST_IDX/TW/ROW/SAMP/WRA/WRB; Aggressive Performance; rst/soft_reset FP
+classic_tx,1027,1672,2,230.47,230.47,-1.006,no,signal_gen TX; virtual-pin @300; no DAC PHY

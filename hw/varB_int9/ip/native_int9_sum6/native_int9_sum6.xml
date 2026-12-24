@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.12.18.17:19:11"
+ outputDirectory="C:/work/Quantum/qick-agilex5/hw/varB_int9/ip/native_int9_sum6/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 5"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="A5ED065BB32AE4S"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="4"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="ay" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="ay" direction="input" role="ay" width="9" />
+  </interface>
+  <interface name="by" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="by" direction="input" role="by" width="9" />
+  </interface>
+  <interface name="ax" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="ax" direction="input" role="ax" width="9" />
+  </interface>
+  <interface name="bx" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="bx" direction="input" role="bx" width="9" />
+  </interface>
+  <interface name="cx" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="cx" direction="input" role="cx" width="9" />
+  </interface>
+  <interface name="dx" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="dx" direction="input" role="dx" width="9" />
+  </interface>
+  <interface name="cy" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="cy" direction="input" role="cy" width="9" />
+  </interface>
+  <interface name="dy" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="dy" direction="input" role="dy" width="9" />
+  </interface>
+  <interface name="ex" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="ex" direction="input" role="ex" width="9" />
+  </interface>
+  <interface name="ey" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="ey" direction="input" role="ey" width="9" />
+  </interface>
+  <interface name="fx" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="fx" direction="input" role="fx" width="9" />
+  </interface>
+  <interface name="fy" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="fy" direction="input" role="fy" width="9" />
+  </interface>
+  <interface name="clr0" kind="reset" start="0">
+   <property name="associatedClock" value="clk" />
+   <property name="synchronousEdges" value="DEASSERT" />
+   <port name="clr0" direction="input" role="reset" width="1" />
+  </interface>
+  <interface name="clr1" kind="reset" start="0">
+   <property name="associatedClock" value="clk" />
+   <property name="synchronousEdges" value="DEASSERT" />
+   <port name="clr1" direction="input" role="reset" width="1" />
+  </interface>
+  <interface name="clk" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="ena" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="ena" direction="input" role="ena" width="3" />
+  </interface>
+  <interface name="resulta" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="resulta" direction="output" role="resulta" width="64" />
+  </interface>
+ </perimeter>
+ <entity kind="native_int9_sum6" version="1.0" name="native_int9_sum6">
+  <parameter name="AUTO_CLK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="A5ED065BB32AE4S" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 5" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_CLK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_CLK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="4" />
+  <generatedFiles>
+   <file
+       path="C:\work\Quantum\qick-agilex5\hw\varB_int9\ip\native_int9_sum6\synth\native_int9_sum6.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\work\Quantum\qick-agilex5\hw\varB_int9\ip\native_int9_sum6\synth\native_int9_sum6.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/work/Quantum/qick-agilex5/hw/varB_int9/ip/native_int9_sum6.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/26.3/ip/altera/native_mac/agilex_edge_native_fxp/agilex_edge_native_fxp_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="native_int9_sum6">"Generating: native_int9_sum6"</message>
+   <message level="Info" culprit="native_int9_sum6">"Generating: native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i"</message>
+   <message level="Info" culprit="native_int9_sum6">generating top-level entity native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i</message>
+   <message level="Info" culprit="native_int9_sum6">Uses both Clear signal</message>
+  </messages>
+ </entity>
+ <entity
+   kind="agilex_native_fixed_point_dsp"
+   version="3.0.0"
+   name="native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i">
+  <parameter name="sub_clken" value="no_reg" />
+  <parameter name="by_width" value="9" />
+  <parameter name="load_const_2nd_pipeline_clken" value="no_reg" />
+  <parameter name="az_clken" value="no_reg" />
+  <parameter name="bz_clken" value="no_reg" />
+  <parameter name="ay_scan_in_clken" value="0" />
+  <parameter name="negate_systolic_reg" value="no_reg" />
+  <parameter name="bx_s_width" value="0" />
+  <parameter name="coef_sel_b_clken" value="no_reg" />
+  <parameter name="load_const_clken" value="no_reg" />
+  <parameter name="result_a_width" value="64" />
+  <parameter name="input_systolic_clken" value="no_reg" />
+  <parameter name="input_pipeline_clken" value="0" />
+  <parameter name="ay_use_scan_in" value="false" />
+  <parameter name="sub_systolic_reg" value="no_reg" />
+  <parameter name="ex_clken" value="0" />
+  <parameter name="by_use_scan_in" value="false" />
+  <parameter name="dy_width" value="9" />
+  <parameter name="fy_width" value="9" />
+  <parameter name="dx_clken" value="0" />
+  <parameter name="operand_source_max" value="input" />
+  <parameter name="operand_source_may" value="input" />
+  <parameter name="ey_s_width" value="0" />
+  <parameter name="ax_s_width" value="0" />
+  <parameter name="output_clken" value="0" />
+  <parameter name="enable_chainout" value="false" />
+  <parameter name="accumulate_clken" value="no_reg" />
+  <parameter name="enable_sub" value="false" />
+  <parameter name="enable_negate" value="false" />
+  <parameter name="signed_max" value="true" />
+  <parameter name="disable_chainout" value="false" />
+  <parameter name="by_s_width" value="0" />
+  <parameter name="signed_may" value="true" />
+  <parameter name="cx_s_width" value="0" />
+  <parameter name="signed_mcx" value="true" />
+  <parameter name="coef_b_7" value="0" />
+  <parameter name="bx_width" value="9" />
+  <parameter name="negate_clken" value="no_reg" />
+  <parameter name="fx_width" value="9" />
+  <parameter name="coef_b_2" value="0" />
+  <parameter name="coef_b_1" value="0" />
+  <parameter name="ey_clken" value="0" />
+  <parameter name="coef_b_0" value="0" />
+  <parameter name="coef_b_6" value="0" />
+  <parameter name="coef_b_5" value="0" />
+  <parameter name="coef_b_4" value="0" />
+  <parameter name="disable_scanin" value="false" />
+  <parameter name="coef_b_3" value="0" />
+  <parameter name="ay_scan_in_width" value="9" />
+  <parameter name="load_const_pipeline_clken" value="no_reg" />
+  <parameter name="load_const_value" value="0" />
+  <parameter name="signed_mby" value="true" />
+  <parameter name="signed_mbx" value="true" />
+  <parameter name="cy_width" value="9" />
+  <parameter name="accum_pipeline_clken" value="no_reg" />
+  <parameter name="delay_scan_out_by" value="false" />
+  <parameter name="signed_mdy" value="true" />
+  <parameter name="signed_mdx" value="true" />
+  <parameter name="coef_sel_a_clken" value="no_reg" />
+  <parameter name="ex_s_width" value="0" />
+  <parameter name="dy_s_width" value="0" />
+  <parameter name="fy_clken" value="0" />
+  <parameter name="signed_mcy" value="true" />
+  <parameter name="signed_mex" value="true" />
+  <parameter name="delay_scan_out_ay" value="false" />
+  <parameter name="fx_s_width" value="0" />
+  <parameter name="second_pipeline_clken" value="0" />
+  <parameter name="signed_mey" value="true" />
+  <parameter name="by_clken" value="0" />
+  <parameter name="operand_source_mby" value="input" />
+  <parameter name="az_width" value="0" />
+  <parameter name="ax_width" value="9" />
+  <parameter name="cx_width" value="9" />
+  <parameter name="ex_width" value="9" />
+  <parameter name="cy_s_width" value="0" />
+  <parameter name="operand_source_mbx" value="input" />
+  <parameter name="dy_clken" value="0" />
+  <parameter name="coef_a_3" value="0" />
+  <parameter name="coef_a_2" value="0" />
+  <parameter name="coef_a_1" value="0" />
+  <parameter name="enable_clr1" value="true" />
+  <parameter name="coef_a_0" value="0" />
+  <parameter name="coef_a_7" value="0" />
+  <parameter name="coef_a_6" value="0" />
+  <parameter name="enable_accumulate" value="false" />
+  <parameter name="enable_clr0" value="true" />
+  <parameter name="coef_a_5" value="0" />
+  <parameter name="coef_a_4" value="0" />
+  <parameter name="enable_double_accum" value="false" />
+  <parameter name="scan_out_width" value="0" />
+  <parameter name="ax_clken" value="0" />
+  <parameter name="clear_type" value="aclr" />
+  <parameter name="signed_mfy" value="true" />
+  <parameter name="signed_mfx" value="true" />
+  <parameter name="bx_clken" value="0" />
+  <parameter name="cx_clken" value="0" />
+  <parameter name="accum_2nd_pipeline_clken" value="no_reg" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 5" />
+  <parameter name="preadder_subtract_b" value="false" />
+  <parameter name="preadder_subtract_a" value="false" />
+  <parameter name="dx_s_width" value="0" />
+  <parameter name="result_b_width" value="0" />
+  <parameter name="bz_width" value="0" />
+  <parameter name="dx_width" value="9" />
+  <parameter name="operation_mode" value="m9x9_sumof6" />
+  <parameter name="cy_clken" value="0" />
+  <parameter name="enable_scanout" value="false" />
+  <parameter name="ay_s_width" value="0" />
+  <parameter name="chain_inout_width" value="0" />
+  <parameter name="ey_width" value="9" />
+  <parameter name="use_chainadder" value="false" />
+  <parameter name="fx_clken" value="0" />
+  <parameter name="fy_s_width" value="0" />
+  <parameter name="enable_loadconst" value="false" />
+  <generatedFiles>
+   <file
+       path="C:\work\Quantum\qick-agilex5\hw\varB_int9\ip\native_int9_sum6\agilex_native_fixed_point_dsp_300\synth\native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i.v"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\work\Quantum\qick-agilex5\hw\varB_int9\ip\native_int9_sum6\agilex_native_fixed_point_dsp_300\synth\native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i.v"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/26.3/ip/altera/native_mac/agilex_edge_native_fxp/agilex_edge_native_fxp_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="native_int9_sum6" as="native_int9_sum6" />
+  <messages>
+   <message level="Info" culprit="native_int9_sum6">"Generating: native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i"</message>
+   <message level="Info" culprit="native_int9_sum6">generating top-level entity native_int9_sum6_agilex_native_fixed_point_dsp_300_snl3u5i</message>
+   <message level="Info" culprit="native_int9_sum6">Uses both Clear signal</message>
+  </messages>
+ </entity>
+</deploy>

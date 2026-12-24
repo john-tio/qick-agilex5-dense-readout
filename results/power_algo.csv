@@ -1,0 +1,4 @@
+variant,dynamic_w,static_before_savings_w,static_savings_w,total_on_chip_w,confidence,notes
+varA_dsp,1.589,1.414,-0.665,2.338,Low,quartus_pow; POWER_DEFAULT_TOGGLE_RATE 12.5%; still Low without SAIF/VCD
+varB_int9,1.271,1.408,-0.662,2.018,Low,quartus_pow; POWER_DEFAULT_TOGGLE_RATE 12.5%; still Low without SAIF/VCD
+varC_tensor_native,1.308,1.407,-0.662,2.054,Low,quartus_pow; POWER_DEFAULT_TOGGLE_RATE 12.5%; still Low without SAIF/VCD

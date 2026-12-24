@@ -1,0 +1,3 @@
+variant,alms,registers,dsp_blocks,m20k_ram_blocks,block_memory_bits,fmax_mhz,setup_slack_ns,tensor_mode_hits,source_fit,source_sta
+varA_dsp,3734,5319,76,104,2097152,155.98,-3.078,0,C:\work\Quantum\qick-agilex5\boards\agilex5_e065b_mdk\quartus\varA_dsp\output_files\qick_varA.fit.summary,C:\work\Quantum\qick-agilex5\boards\agilex5_e065b_mdk\quartus\varA_dsp\output_files\qick_varA.sta.rpt
+varC_tensor,1815,2840,4,78,1572864,301.84,0.020,1,C:\work\Quantum\qick-agilex5\boards\agilex5_e065b_mdk\quartus\varC_tensor\output_files\qick_varC.fit.summary,C:\work\Quantum\qick-agilex5\boards\agilex5_e065b_mdk\quartus\varC_tensor\output_files\qick_varC.sta.rpt

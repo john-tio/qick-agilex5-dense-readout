@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Dec 18 17:01:22 2026
+Quartus Prime Version : 26.3.0 Build 114 10/14/2026 SC Pro Edition
+Revision Name : qick_varC
+Top-level Entity Name : bench_top_varC
+Family : Agilex 5
+Device : A5ED065BB32AE4S
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 1,815 / 222,400 ( < 1 % )
+Total dedicated logic registers : 2840
+Total pins : 0 / 628 ( 0 % )
+Total block memory bits : 1,572,864 / 32,993,280 ( 5 % )
+Total RAM Blocks : 78 / 1,611 ( 5 % )
+Total DSP Blocks : 4 / 846 ( < 1 % )
+Total GTS Transceiver Channels : 0 / 24 ( 0 % )
+Total HSSI Ethernet Channels : 0 / 6 ( 0 % )
+Total HSSI PCIEs : 0 / 6 ( 0 % )
+Total HSSI HPS : 0 / 1 ( 0 % )
+Total PLLs : 0 / 15 ( 0 % )

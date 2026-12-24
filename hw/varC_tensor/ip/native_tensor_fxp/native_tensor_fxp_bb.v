@@ -1,0 +1,22 @@
+module native_tensor_fxp (
+		input  wire        clk,          //          clk.clk,          Input data bus to the DOT product
+		input  wire        clr0,         //         clr0.clr,          Input data bus to the DOT product
+		input  wire        clr1,         //         clr1.clr,          Input data bus to the DOT product
+		input  wire        load_bb_one,  //  load_bb_one.load_bb_one,  One bit port used to select which set of registers to be preloaded
+		input  wire        load_bb_two,  //  load_bb_two.load_bb_two,  One bit port used to select which set of registers to be preloaded
+		input  wire        load_buf_sel, // load_buf_sel.load_buf_sel, Used to switch the set of ping pong registers for computation
+		input  wire [7:0]  data_in_1,    //    data_in_1.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_2,    //    data_in_2.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_3,    //    data_in_3.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_4,    //    data_in_4.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_5,    //    data_in_5.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_6,    //    data_in_6.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_7,    //    data_in_7.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_8,    //    data_in_8.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_9,    //    data_in_9.data_in,      Input data bus to the DOT product
+		input  wire [7:0]  data_in_10,   //   data_in_10.data_in,      Input data bus to the DOT product
+		output wire [31:0] fxp32_col_1,  //  fxp32_col_1.result,       Output data bus in 32-bit fixed-point data format
+		output wire [31:0] fxp32_col_2   //  fxp32_col_2.result,       Output data bus in 32-bit fixed-point data format
+	);
+endmodule
+

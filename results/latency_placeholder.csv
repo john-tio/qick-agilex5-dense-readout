@@ -1,0 +1,3 @@
+variant,measurement,cycles,ns_at_fmax,status,notes
+varA_dsp,harness_cycle_counter,,,pending_hw,Program SOF then run sw/run_test.tcl; latency = result_valid - first_accept
+varC_tensor,harness_cycle_counter,,,pending_hw,Same harness; only quote after USE_NATIVE_IP=1 and TENSOR_FXP fitter confirmation
